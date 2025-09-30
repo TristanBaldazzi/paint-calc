@@ -1,0 +1,27 @@
+{
+  "name": "Paint Calc - Calculateur de Peinture Professionnel",
+  "short_name": "Paint Calc",
+  "description": "Calculateur de peinture professionnel gratuit pour calculer précisément la quantité de peinture nécessaire pour vos projets.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#1e293b",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable any"
+    }
+  ],
+  "categories": ["utilities", "productivity", "business"],
+  "lang": "fr",
+  "dir": "ltr"
+}

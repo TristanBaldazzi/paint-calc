@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://paint-calc.vercel.app/sitemap.xml
+
+# Optimisations SEO
+Crawl-delay: 1
