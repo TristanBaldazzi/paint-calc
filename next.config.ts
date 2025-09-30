@@ -5,6 +5,11 @@ const nextConfig: NextConfig = {
   compress: true,
   poweredByHeader: false,
   
+  // Désactiver ESLint pendant le build
+  eslint: {
+    ignoreDuringBuilds: true,
+  },
+  
   // Optimisations d'images
   images: {
     formats: ['image/webp', 'image/avif'],

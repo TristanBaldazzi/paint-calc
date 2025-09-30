@@ -21,6 +21,7 @@ const eslintConfig = [
     ],
   },
   {
+    files: ["**/*.{js,jsx,ts,tsx}"],
     rules: {
       "react-hooks/exhaustive-deps": "off",
       "react/no-unescaped-entities": "off",
