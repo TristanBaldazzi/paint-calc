@@ -25,7 +25,17 @@ export const metadata: Metadata = {
     "artisan peinture",
     "bricolage peinture",
     "rénovation peinture",
-    "peinture maison"
+    "peinture maison",
+    "calcul surface peinture",
+    "combien de peinture",
+    "rendement peinture m2",
+    "calculateur peinture gratuit",
+    "peinture intérieure",
+    "peinture extérieure",
+    "guide peinture",
+    "conseils peinture professionnel",
+    "calcul peinture mur",
+    "quantité peinture par m2"
   ],
   authors: [{ name: "Tristan Baldazzi", url: "mailto:tristan.baldazzi@makemydesign.fr" }],
   creator: "Tristan Baldazzi",
@@ -65,18 +75,24 @@ export const metadata: Metadata = {
   },
   alternates: {
     canonical: "https://paint-calc.vercel.app",
+    languages: {
+      'fr-FR': 'https://paint-calc.vercel.app',
+      'fr': 'https://paint-calc.vercel.app',
+    },
   },
   category: "Tools",
   classification: "Calculateur de peinture professionnel",
   manifest: "/manifest.json",
+  metadataBase: new URL('https://paint-calc.vercel.app'),
   other: {
     "application-name": "Paint Calc",
     "apple-mobile-web-app-title": "Paint Calc",
     "apple-mobile-web-app-capable": "yes",
-    "apple-mobile-web-app-status-bar-style": "default",
+    "apple-mobile-web-app-status-bar-style": "black-translucent",
     "mobile-web-app-capable": "yes",
     "msapplication-TileColor": "#1e293b",
     "theme-color": "#1e293b",
+    "format-detection": "telephone=no",
   },
 };
 

@@ -5,6 +5,12 @@ const nextConfig: NextConfig = {
   compress: true,
   poweredByHeader: false,
   
+  // Optimisations SEO avancées
+  trailingSlash: false,
+  generateBuildId: async () => {
+    return 'build-' + Date.now()
+  },
+  
   // Désactiver ESLint pendant le build
   eslint: {
     ignoreDuringBuilds: true,

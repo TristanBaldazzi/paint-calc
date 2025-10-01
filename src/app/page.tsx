@@ -161,6 +161,107 @@ export default function Home() {
         }}
       />
       
+      {/* FAQ Structured Data */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Comment calculer la quantité de peinture nécessaire ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Pour calculer la quantité de peinture, multipliez la surface en m² par le nombre de couches, puis divisez par le rendement de la peinture (généralement 8-10 m²/L). Ajoutez 10% de marge de sécurité et tenez compte de la porosité du support."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Quel est le rendement moyen d'une peinture ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Le rendement varie selon le type de peinture : standard (8 m²/L), premium (10 m²/L), mate (7 m²/L), satinée (8.5 m²/L), brillante (9 m²/L), lavable (7.5 m²/L), anti-moisissure (6.5 m²/L)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Comment préparer un mur avant de peindre ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Nettoyez la surface avec du savon, rincez et laissez sécher. Poncez les aspérités et les anciennes peintures écaillées. Appliquez un primaire sur les surfaces poreuses. Protégez les plinthes, prises et interrupteurs."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Quelles sont les conditions optimales pour peindre ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Peignez par temps sec avec une température entre 15°C et 25°C, une humidité inférieure à 70%, et une ventilation modérée sans courant d'air."
+                }
+              }
+            ]
+          })
+        }}
+      />
+      
+      {/* HowTo Structured Data */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "HowTo",
+            "name": "Comment calculer la quantité de peinture pour un projet",
+            "description": "Guide étape par étape pour calculer précisément la quantité de peinture nécessaire",
+            "image": "https://paint-calc.vercel.app/og-image.png",
+            "totalTime": "PT5M",
+            "estimatedCost": {
+              "@type": "MonetaryAmount",
+              "currency": "EUR",
+              "value": "0"
+            },
+            "supply": [
+              {
+                "@type": "HowToSupply",
+                "name": "Mètre ruban"
+              },
+              {
+                "@type": "HowToSupply", 
+                "name": "Calculateur de peinture"
+              }
+            ],
+            "step": [
+              {
+                "@type": "HowToStep",
+                "name": "Mesurer la surface",
+                "text": "Mesurez la longueur et la hauteur de chaque mur, puis calculez la surface totale en m²",
+                "image": "https://paint-calc.vercel.app/og-image.png"
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Déterminer le type de peinture",
+                "text": "Choisissez le type de peinture selon vos besoins : standard, premium, mate, satinée, etc.",
+                "image": "https://paint-calc.vercel.app/og-image.png"
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Évaluer l'état du support",
+                "text": "Déterminez la porosité du support : normal, poreux, très poreux ou lisse",
+                "image": "https://paint-calc.vercel.app/og-image.png"
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Calculer la quantité",
+                "text": "Utilisez notre calculateur pour obtenir la quantité exacte de peinture nécessaire avec marge de sécurité",
+                "image": "https://paint-calc.vercel.app/og-image.png"
+              }
+            ]
+          })
+        }}
+      />
+      
       <div className="min-h-screen bg-gradient-to-br from-slate-900 via-blue-900 to-indigo-900 relative overflow-hidden">
       {/* Background Animation */}
       <div className="absolute inset-0 bg-gradient-to-br from-slate-800/30 via-blue-800/30 to-indigo-800/30">
